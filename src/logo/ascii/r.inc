@@ -292,6 +292,24 @@ static const FFlogo R[] = {
         },
     },
     #endif
+    #ifdef FASTFETCH_DATATEXT_LOGO_RIME
+    // RimeOS
+    {
+        .names = { "rime" },
+        .lines = FASTFETCH_DATATEXT_LOGO_RIME,
+        .colors = {
+            FF_COLOR_FG_256 "231",
+            FF_COLOR_FG_256 "255",
+            FF_COLOR_FG_256 "123",
+            FF_COLOR_FG_256 "123",
+            FF_COLOR_FG_256 "123",
+            FF_COLOR_FG_256 "37",
+            FF_COLOR_FG_256 "37",
+            FF_COLOR_FG_256 "37",
+            FF_COLOR_FG_256 "37",
+        },
+    },
+    #endif
     // LAST
     {},
 };
